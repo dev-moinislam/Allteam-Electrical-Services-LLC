@@ -747,8 +747,8 @@ ul {
 }
 
 /* Placeholders for CSS if actual images are unavailable */
-.panel-img { background-image: url('C:/Users/Zbook/.gemini/antigravity/brain/26bc9a54-8a5a-4da2-9672-fb4dc996deea/panel_upgrade_project_1776090578825.png'); }
-.tree-img { background-image: url('C:/Users/Zbook/.gemini/antigravity/brain/26bc9a54-8a5a-4da2-9672-fb4dc996deea/tree_damage_repair_1776090600051.png'); }
+.panel-img { background-image: url('https://images.unsplash.com/photo-1599839619722-39751411ea63?auto=format&fit=crop&w=800&q=80'); }
+.tree-img { background-image: url('https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=800&q=80'); }
 .wire-img { background-image: url('https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=600&q=80'); }
 .comm-img { background-image: url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=600&q=80'); }
 
